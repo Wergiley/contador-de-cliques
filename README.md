@@ -6,9 +6,3 @@ Projeto simples desenvolvido em **React** para praticar os conceitos fundamentai
 * React.js
 * JavaScript (ES6)
 * HTML5 / CSS3
-
-## 💻 Como executar o projeto
-
-1. Clone o repositório:
-   ```bash
-   git clone [https://github.com/SEU_USUARIO/contador-de-cliques.git](https://github.com/SEU_USUARIO/contador-de-cliques.git)
