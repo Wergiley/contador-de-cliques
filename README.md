@@ -1,6 +1,6 @@
 # 🔢 Contador de Cliques
 
-Projeto simples desenvolvido em **React** para praticar os conceitos fundamentais de gerenciamento de estado (`useState`), manipulação de eventos (`onClick`) e criação de componentes funcionais.
+Projeto desenvolvido em **React** para praticar os conceitos fundamentais de gerenciamento de estado (`useState`), manipulação de eventos (`onClick`) e criação de componentes funcionais.
 
 ## 🚀 Tecnologias Utilizadas
 * React.js
@@ -9,6 +9,6 @@ Projeto simples desenvolvido em **React** para praticar os conceitos fundamentai
 
 ## 💻 Como executar o projeto
 
-1. Clone o repositório:
+1. Entre na pasta do projeto:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/contador-de-cliques.git](https://github.com/SEU_USUARIO/contador-de-cliques.git)
+   cd contador-de-cliques
